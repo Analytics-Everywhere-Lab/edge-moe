@@ -1,6 +1,6 @@
 # Reproducibility bundle — MoE vs dense LLM inference on consumer and edge hardware
 
-This is the anonymous bundle for the paper. It contains everything
+This is the bundle for the paper. It contains everything
 needed to re-run the benchmarks and re-derive the tables and figures
 the paper cites. No internal planning notes or author identifiers are
 included.
